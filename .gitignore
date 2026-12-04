@@ -1,0 +1,19 @@
+# Local tool state and build products
+/build/
+/work/
+/.Xil/
+/xsim.dir/
+*.jou
+*.log
+*.wdb
+*.vcd
+*.ghw
+*.dcp
+*.bit
+*.lic
+*.xpr
+*.runs/
+*.cache/
+*.sim/
+__pycache__/
+.vscode/
